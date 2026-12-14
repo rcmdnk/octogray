@@ -1,5 +1,21 @@
 {
   "extends": [
     "config:base"
+  ],
+  "bundler": {
+    "enabled": false
+  },
+  "packageRules": [
+    {
+      "matchManagers": ["github-actions"],
+      "matchDepTypes": ["action"],
+      "automerge": true,
+      "ignoreTests": true
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "matchDepTypes": ["uses-with"],
+      "enabled": false
+    }
   ]
 }
